@@ -1,50 +1,50 @@
 {
   "monday": {
-    "date": "23. November",
+    "date": "30. November",
     "local": {
-      "name": "Kalbshackbraten",
-      "description": "Mit Kartoffel Kroketten und Karoten"
+      "name": "Rindsragout Satay",
+      "description": "Mit Jasminreis und Blumenkohl"
     },
     "veggie": {
-      "name": "Randen Risotto",
-      "description": "Mit Feta und jungem Spinat"
+      "name": "Gemüselasagne",
+      "description": "Mit Tomatensauce"
     }
   },
   "tuesday": {
-    "date": "24. November",
+    "date": "1. Dezember",
     "local": {
-      "name": "Fischknusperli",
-      "description": "Mit Salzkartoffeln und Rahmspinat"
+      "name": "Spanische Bowl mit Poulet",
+      "description": "Mit Paprikareis, Chorizo und Zitrusfrüchte"
     },
     "veggie": {
-      "name": "Falafel",
-      "description": "Mit Tomaten Cous Cous"
+      "name": "Kichererbsen Stroganoff",
+      "description": "Mit Spätzli und Gemüse"
     }
   },
   "wednesday": {
-    "date": "25. November",
+    "date": "2. Dezember",
     "local": {
-      "name": "Nippon Bowl",
-      "description": "Mit Reis ,Teriyaki Poulet ,Edamame und Shitake"
+      "name": "Kalbsmeatballs",
+      "description": "Mit Preiselbeersauce und Kartoffel-Lauchgratin"
     },
     "veggie": {
-      "name": "Vietnamesische Bowl",
-      "description": "Mit Nudeln, Tofu , Gurken und Salat"
+      "name": "Vegi Älpler",
+      "description": "Mit Apfelmuss und Röstzwiebeln"
     }
   },
   "thursday": {
-    "date": "26. November",
+    "date": "3. November",
     "local": {
-      "name": "Cervelat Cordon Bleu",
+      "name": "Hamburger",
       "description": "Mit Pommes frites & Toppings"
     },
     "veggie": {
-      "name": "Raclette",
-      "description": "Mit Kartoffeln und Essiggemüse"
+      "name": "Vegetarischer Burger",
+      "description": "Mit Pesto Rosso und Pommes frites"
     }
   },
   "friday": {
-    "date": "27. November",
+    "date": "4. November",
     "local": {
       "name": "Climate- Marktbuffet",
       "description": "Mit buntem Allerlei & es hät solangs hät"

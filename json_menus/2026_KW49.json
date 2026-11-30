@@ -1,0 +1,57 @@
+{
+  "monday": {
+    "date": "30. November",
+    "local": {
+      "name": "Rindsragout Satay",
+      "description": "Mit Jasminreis und Blumenkohl"
+    },
+    "veggie": {
+      "name": "Gemüselasagne",
+      "description": "Mit Tomatensauce"
+    }
+  },
+  "tuesday": {
+    "date": "1. Dezember",
+    "local": {
+      "name": "Spanische Bowl mit Poulet",
+      "description": "Mit Paprikareis, Chorizo und Zitrusfrüchte"
+    },
+    "veggie": {
+      "name": "Kichererbsen Stroganoff",
+      "description": "Mit Spätzli und Gemüse"
+    }
+  },
+  "wednesday": {
+    "date": "2. Dezember",
+    "local": {
+      "name": "Kalbsmeatballs",
+      "description": "Mit Preiselbeersauce und Kartoffel-Lauchgratin"
+    },
+    "veggie": {
+      "name": "Vegi Älpler",
+      "description": "Mit Apfelmuss und Röstzwiebeln"
+    }
+  },
+  "thursday": {
+    "date": "3. November",
+    "local": {
+      "name": "Hamburger",
+      "description": "Mit Pommes frites & Toppings"
+    },
+    "veggie": {
+      "name": "Vegetarischer Burger",
+      "description": "Mit Pesto Rosso und Pommes frites"
+    }
+  },
+  "friday": {
+    "date": "4. November",
+    "local": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    },
+    "veggie": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    }
+  }
+}
