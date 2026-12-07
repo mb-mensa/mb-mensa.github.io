@@ -1,0 +1,57 @@
+{
+  "monday": {
+    "date": "7. Dezember",
+    "local": {
+      "name": "Kolumbianische Bowl",
+      "description": "Mit Reis, Salchicha-Wurst Avocado, Spiegelei und Bohnen"
+    },
+    "veggie": {
+      "name": "Walliser Rösti",
+      "description": "Mit Tomaten und Käse überbacken"
+    }
+  },
+  "tuesday": {
+    "date": "8. Dezember",
+    "local": {
+      "name": "Chicken Tikka Masala",
+      "description": "Mit Reis und Gemüse"
+    },
+    "veggie": {
+      "name": "Kartoffelgratin mit Brie und Birnen",
+      "description": "Mit Spätzli und Gemüse"
+    }
+  },
+  "wednesday": {
+    "date": "9. Dezember",
+    "local": {
+      "name": "Tessiner Braten",
+      "description": "Mit Nudeln und Pflaumenjus dazu frisches Gemüse"
+    },
+    "veggie": {
+      "name": "Kürbis Risotto",
+      "description": "Mit Kernen und mariniertem Rucola"
+    }
+  },
+  "thursday": {
+    "date": "10. Dezember",
+    "local": {
+      "name": "Weihnachtsmenu",
+      "description": "Rinds Hohrückensteak"
+    },
+    "veggie": {
+      "name": "Pinsa Verdure",
+      "description": "Mit Ofengemüse"
+    }
+  },
+  "friday": {
+    "date": "11. Dezember",
+    "local": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    },
+    "veggie": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    }
+  }
+}

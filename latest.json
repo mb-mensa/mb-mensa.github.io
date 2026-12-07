@@ -1,50 +1,50 @@
 {
   "monday": {
-    "date": "30. November",
+    "date": "7. Dezember",
     "local": {
-      "name": "Rindsragout Satay",
-      "description": "Mit Jasminreis und Blumenkohl"
+      "name": "Kolumbianische Bowl",
+      "description": "Mit Reis, Salchicha-Wurst Avocado, Spiegelei und Bohnen"
     },
     "veggie": {
-      "name": "Gemüselasagne",
-      "description": "Mit Tomatensauce"
+      "name": "Walliser Rösti",
+      "description": "Mit Tomaten und Käse überbacken"
     }
   },
   "tuesday": {
-    "date": "1. Dezember",
+    "date": "8. Dezember",
     "local": {
-      "name": "Spanische Bowl mit Poulet",
-      "description": "Mit Paprikareis, Chorizo und Zitrusfrüchte"
+      "name": "Chicken Tikka Masala",
+      "description": "Mit Reis und Gemüse"
     },
     "veggie": {
-      "name": "Kichererbsen Stroganoff",
+      "name": "Kartoffelgratin mit Brie und Birnen",
       "description": "Mit Spätzli und Gemüse"
     }
   },
   "wednesday": {
-    "date": "2. Dezember",
+    "date": "9. Dezember",
     "local": {
-      "name": "Kalbsmeatballs",
-      "description": "Mit Preiselbeersauce und Kartoffel-Lauchgratin"
+      "name": "Tessiner Braten",
+      "description": "Mit Nudeln und Pflaumenjus dazu frisches Gemüse"
     },
     "veggie": {
-      "name": "Vegi Älpler",
-      "description": "Mit Apfelmuss und Röstzwiebeln"
+      "name": "Kürbis Risotto",
+      "description": "Mit Kernen und mariniertem Rucola"
     }
   },
   "thursday": {
-    "date": "3. November",
+    "date": "10. Dezember",
     "local": {
-      "name": "Hamburger",
-      "description": "Mit Pommes frites & Toppings"
+      "name": "Weihnachtsmenu",
+      "description": "Rinds Hohrückensteak"
     },
     "veggie": {
-      "name": "Vegetarischer Burger",
-      "description": "Mit Pesto Rosso und Pommes frites"
+      "name": "Pinsa Verdure",
+      "description": "Mit Ofengemüse"
     }
   },
   "friday": {
-    "date": "4. November",
+    "date": "11. Dezember",
     "local": {
       "name": "Climate- Marktbuffet",
       "description": "Mit buntem Allerlei & es hät solangs hät"
