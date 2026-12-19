@@ -1,0 +1,57 @@
+{
+  "monday": {
+    "date": "21. Dezember",
+    "local": {
+      "name": "Kalbs Pojarsky",
+      "description": "Mit Kartoffel-Lauch Gratin und Gemüse"
+    },
+    "veggie": {
+      "name": "Kürbis Tortelli",
+      "description": "Mit Rahmsauce und Gemüse"
+    }
+  },
+  "tuesday": {
+    "date": "22. Dezember",
+    "local": {
+      "name": "Poulet Brust",
+      "description": "Mit Safran Risotto und Chimichurri"
+    },
+    "veggie": {
+      "name": "Knusprige Auberginen",
+      "description": "Mit Risotto und Gemüse"
+    }
+  },
+  "wednesday": {
+    "date": "23. Dezember",
+    "local": {
+      "name": "Asia Beef",
+      "description": "Mit Reis und Gemüse"
+    },
+    "veggie": {
+      "name": "Bünder Pizokel",
+      "description": "Mit  Spinat und Waldpilze"
+    }
+  },
+  "thursday": {
+    "date": "24. Dezember",
+    "local": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    },
+    "veggie": {
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
+    }
+  },
+  "friday": {
+    "date": "18. Dezember",
+    "local": {
+      "name": "Frohes Weihnachtsfest",
+      "description": ""
+    },
+    "veggie": {
+      "name": "Frohes Weihnachtsfest",
+      "description": "13.50"
+    }
+  }
+}

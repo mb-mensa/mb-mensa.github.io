@@ -1,57 +1,57 @@
 {
   "monday": {
-    "date": "7. Dezember",
+    "date": "21. Dezember",
     "local": {
-      "name": "Kolumbianische Bowl",
-      "description": "Mit Reis, Salchicha-Wurst Avocado, Spiegelei und Bohnen"
+      "name": "Kalbs Pojarsky",
+      "description": "Mit Kartoffel-Lauch Gratin und Gemüse"
     },
     "veggie": {
-      "name": "Walliser Rösti",
-      "description": "Mit Tomaten und Käse überbacken"
+      "name": "Kürbis Tortelli",
+      "description": "Mit Rahmsauce und Gemüse"
     }
   },
   "tuesday": {
-    "date": "8. Dezember",
+    "date": "22. Dezember",
     "local": {
-      "name": "Chicken Tikka Masala",
-      "description": "Mit Reis und Gemüse"
+      "name": "Poulet Brust",
+      "description": "Mit Safran Risotto und Chimichurri"
     },
     "veggie": {
-      "name": "Kartoffelgratin mit Brie und Birnen",
-      "description": "Mit Spätzli und Gemüse"
+      "name": "Knusprige Auberginen",
+      "description": "Mit Risotto und Gemüse"
     }
   },
   "wednesday": {
-    "date": "9. Dezember",
+    "date": "23. Dezember",
     "local": {
-      "name": "Tessiner Braten",
-      "description": "Mit Nudeln und Pflaumenjus dazu frisches Gemüse"
+      "name": "Asia Beef",
+      "description": "Mit Reis und Gemüse"
     },
     "veggie": {
-      "name": "Kürbis Risotto",
-      "description": "Mit Kernen und mariniertem Rucola"
+      "name": "Bünder Pizokel",
+      "description": "Mit  Spinat und Waldpilze"
     }
   },
   "thursday": {
-    "date": "10. Dezember",
+    "date": "24. Dezember",
     "local": {
-      "name": "Weihnachtsmenu",
-      "description": "Rinds Hohrückensteak"
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
     },
     "veggie": {
-      "name": "Pinsa Verdure",
-      "description": "Mit Ofengemüse"
+      "name": "Climate- Marktbuffet",
+      "description": "Mit buntem Allerlei & es hät solangs hät"
     }
   },
   "friday": {
-    "date": "11. Dezember",
+    "date": "18. Dezember",
     "local": {
-      "name": "Climate- Marktbuffet",
-      "description": "Mit buntem Allerlei & es hät solangs hät"
+      "name": "Frohes Weihnachtsfest",
+      "description": ""
     },
     "veggie": {
-      "name": "Climate- Marktbuffet",
-      "description": "Mit buntem Allerlei & es hät solangs hät"
+      "name": "Frohes Weihnachtsfest",
+      "description": "13.50"
     }
   }
 }
